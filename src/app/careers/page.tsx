@@ -10,21 +10,21 @@ const roles = [
   {
     title: "Senior Full-Stack Engineer",
     division: "NQForge & Products Team",
-    location: "Bengaluru (Hybrid)",
+    location: "Colombo (Hybrid)",
     details: "Requires deep experience in Next.js 15, React 19, TypeScript, and .NET Core C# API creation. You will construct modular developer tools and orchestrate containerized applications.",
     icon: Code2
   },
   {
     title: "Senior Systems & DevOps Architect",
     division: "Cloud & Infrastructure Team",
-    location: "Remote (India)",
+    location: "Remote (Sri Lanka)",
     details: "Focusing on PostgreSQL scaling, database replication, multi-region container deployments on Azure/AWS, and constructing CI/CD actions files.",
     icon: Layers
   },
   {
     title: "Interactive UX / Product Designer",
     division: "Design & Identity Studio",
-    location: "Bengaluru (Hybrid)",
+    location: "Kandy (Hybrid)",
     details: "Crafting visual styles, glassmorphic layout tokens, vector icon sets, and high-fidelity Framer Motion micro-animations. A portfolio displaying motion craft is required.",
     icon: PenTool
   }

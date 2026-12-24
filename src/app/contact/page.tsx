@@ -99,7 +99,7 @@ export default function Contact() {
                     Corporate Studio
                   </h4>
                   <p className="text-sm font-bold text-white mt-0.5">
-                    Bengaluru, India
+                    Colombo & Kandy, Sri Lanka
                   </p>
                   <p className="text-xs text-neutral-400 leading-normal">
                     Remote Hybrid operations globally.
