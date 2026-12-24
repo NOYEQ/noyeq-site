@@ -21,11 +21,11 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/powerevlk",
-        destination: "https://evmaplk.vercel.app/powerevlk",
+        destination: "https://powerevlk.vercel.app/powerevlk",
       },
       {
         source: "/powerevlk/:path*",
-        destination: "https://evmaplk.vercel.app/powerevlk/:path*",
+        destination: "https://powerevlk.vercel.app/powerevlk/:path*",
       },
     ];
   },
