@@ -6,8 +6,13 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "evmaplk.noyeq.com" }],
-        destination: "https://noyeq.com/evmaplk/:path*",
+        has: [{ type: "host", value: "powerevlk.noyeq.com" }],
+        destination: "https://noyeq.com/powerevlk/:path*",
+        permanent: true,
+      },
+      {
+        source: "/evmaplk/:path*",
+        destination: "/powerevlk/:path*",
         permanent: true,
       },
     ];
@@ -15,12 +20,12 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
-        source: "/evmaplk",
-        destination: "https://evmaplk.vercel.app/evmaplk",
+        source: "/powerevlk",
+        destination: "https://evmaplk.vercel.app/powerevlk",
       },
       {
-        source: "/evmaplk/:path*",
-        destination: "https://evmaplk.vercel.app/evmaplk/:path*",
+        source: "/powerevlk/:path*",
+        destination: "https://evmaplk.vercel.app/powerevlk/:path*",
       },
     ];
   },
